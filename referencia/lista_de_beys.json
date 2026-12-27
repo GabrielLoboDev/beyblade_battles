@@ -1,0 +1,32 @@
+{
+    "metal-fusion": [
+        { "id": 1, "name": "Storm Pegasus 105RF", "owner": "Ginka Hagane", "type": "Ataque", "comments": "" },
+        { "id": 2, "name": "Rock Leone 145WB", "owner": "Kyoya Tategami", "type": "Defesa", "comments": "" },
+        { "id": 3, "name": "Flame Sagittario C145S", "owner": "Kenta Yumia", "type": "Equilíbrio", "comments": "" },
+        { "id": 4, "name": "Dark Bull 145SD", "owner": "Benkei Hanawa", "type": "", "comments": "" },
+        { "id": 5, "name": "Clay Aries ED145B", "owner": "Hyoma", "type": "", "comments": "Rock Aries nos brinquedos" },
+        { "id": 6, "name": "Wind Aquario 100HF/S", "owner": "Hikaru Hasama", "type": "", "comments": "Storm Aquarios nos brinquedos." },
+        { "id": 7, "name": "Earth Eagle 145WD", "owner": "Tsubasa Otori", "type": "", "comments": "Earth Aquila no Japão." },
+        { "id": 8, "name": "Flame Libra T125ES", "owner": "Yu Tendo", "type": "", "comments": "" },
+        { "id": 9, "name": "Burn Fireblaze 135MS", "owner": "Phoenix / Ryo Hagane", "type": "", "comments": "Burn Phoenix no Japão." },
+        { "id": 10, "name": "Lightning L-Drago 100HF", "owner": "Ryuga", "type": "", "comments": "Único bey que gira no sentido anti-horário." },
+        { "id": 11, "name": "Dark Wolf DF145FS", "owner": "Doji", "type": "", "comments": "" },
+        { "id": 12, "name": "Mad Gasher CH120FS", "owner": "Tetsuya Watarigani", "type": "", "comments": "1° versão; Mad Cancer no Japão." },
+        { "id": 13, "name": "Dark Gasher CH120FS", "owner": "Tetsuya Watarigani", "type": "", "comments": "2° versão; Dark Cancer no Japão." },
+        { "id": 14, "name": "Storm Capricorn M145Q", "owner": "Tobio Oike / Capitão Capri", "type": "", "comments": "Storm Capricorne no Japão." },
+        { "id": 15, "name": "Evil Gemios DF145FS", "owner": "Dan e Reiki Sodo", "type": "", "comments": "Killer Gemios no Japão." },
+        { "id": 16, "name": "Earh Virgo GB145BS", "owner": "Teru Saotome", "type": "", "comments": "" },
+        { "id": 17, "name": "Thermal Pisces T125ES", "owner": "Ryutaro Fukami", "type": "", "comments": "" },
+        { "id": 18, "name": "Poison Serpent SW145SD", "owner": "Reiji Mizuchi", "type": "", "comments": "" },
+        { "id": 19, "name": "Rock Scorpio T125JB", "owner": "Busujima", "type": "", "comments": "Rock Escolpio no Japão." },
+        { "id": 20, "name": "Rock Orso D125B", "owner": "Kumade Brothers (Kumaki, Kumasuke e Kumata)", "type": "", "comments": "" },
+        { "id": 21, "name": "Cyber Pegasus 100HF", "owner": "Sora Akatsuki", "type": "", "comments": "Cyber Pegasys no Japão." },
+        { "id": 22, "name": "Midnight Bull 125SF", "owner": "Genérico", "type": "", "comments": "Usado por figurantes / Desafios locais." },
+        { "id": 23, "name": "Inferno Sagittario 145S", "owner": "Genérico", "type": "", "comments": "Usado por figurantes / Desafios locais." },
+        { "id": 24, "name": "Heat Cetus 125FS", "owner": "Benkei Hanawa", "type": "", "comments": "Usado por Benkei antes de conseguir o Dark Bull" },
+        { "id": 25, "name": "Clay Cetus 145FS", "owner": "Taraba", "type": "", "comments": "" },
+        { "id": 26, "name": "Heat Crow 125FS / 145HF", "owner": "Akira, Dan e Reiki Sodo", "type": "", "comments": "Dan e Reiki Sodo antes de receber o Gemios." },
+        { "id": 27, "name": "wind Northern Cross 145B / 125WB", "owner": "Echizen / Kazuki", "type": "", "comments": "" },
+        { "id": 28, "name": "Mad Northern Cross 145F", "owner": "Madoka Amano", "type": "", "comments": "Usado apenas para testes e análises." }
+    ]
+}
